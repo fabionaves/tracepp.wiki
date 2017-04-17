@@ -28,6 +28,13 @@
 
 8. Edite o arquivo settings.py para suas configurações.
 
+9. Crie o usuário administrador do Tracepp
+> $ python3 manage.py createsuperuser
+
+10. Inicie o servidor:
+> $ python3 tracepp/manage.py runserver
+
+11. Feito isso é só acessar a URL  http://localhost:8000/tracepp/project/list/add/ e configurar o projeto.
 
 
 
