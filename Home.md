@@ -13,7 +13,9 @@
 
 5. Agora vamos instalar as dependências do Tracepp, com o comando:
 > $ pip3 install django 
+
 > $ pip3 install GitPython Pygments django-simple-history 
+
 > $ pip3 install python-redmine==1.5.1
 
 6. Agora criamos o settings.py a partir do exemplo já disponibilizado no tracepp, para isso faça uma copia de tracepp/tracepp/settings_example.py  para tracepp/tracepp/settings.py  
@@ -21,6 +23,7 @@
 
 7. Vamos criar o banco de dados SQLite utilizado pelo tracepp com o commando
 > $ python3 tracepp/manage.py makemigrations
+
 > $ python3 tracepp/manage.py migrate
 
 8. Edite o arquivo settings.py para suas configurações.
