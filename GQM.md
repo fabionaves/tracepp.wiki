@@ -1,3 +1,5 @@
+Questões e métricas aplicadas nos questionários de avaliação do Tracepp.
+
 # Objetivo (G1): Obter o perfil dos respondentes do survey
 ## (Q1): Qual o sua função atual?
 * (M1): Numero de respondentes por função.
