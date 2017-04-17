@@ -45,6 +45,7 @@ Utilizo;
 Utilizo Moderadamente;
 Utilizo Muito;
 
+# Objetivo (G2): Testar se as funcionalidades oferecidas pela ferramenta proposta neste trabalho são úteis as equipes de desenvolvimento
 ## (Q6) A disposição das informações nos 4 níveis (Projeto, Sprint, Requisitos e Estória de Usuário) são de fácil navegação.	
 * (M6) Facilidade de navegação. 
 * Opções:
@@ -99,6 +100,7 @@ Indiferente;
 Concordo parcialmente;
 Concordo totalmente;
 
+# Objetivo (G3): Testar as dificuldades de utilização da ferramenta Tracepp
 ## (Q13)  Indique o grau de dificuldade dos cadastros de: sprint, requisitos e estórias de usuário que devem ser feitos no Tracepp.	
 * (M13) Grau de dificuldade dos cadastros manuais	
 * Opções:
