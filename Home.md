@@ -1,5 +1,5 @@
 ## Install
-1. Crie o virtualenv que irá rodar o tracepp, com o commando:
+1.  Crie o virtualenv que irá rodar o tracepp, com o commando:
 > $ sudo python3 -m venv traceppenv
 
 2. Inicie o virtualenv criado com o comando:
