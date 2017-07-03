@@ -7,7 +7,7 @@
 
 > $ git pull
 
-3. Atualize o banco de dados
+3. Atualize o banco de dados (Necessário apenas se a atualização fez alguma modificação no banco de dados)
 > python manage.py makemigrations
 
 > python manage.py migrate
