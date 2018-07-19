@@ -1,5 +1,5 @@
 ## Install
-OBS: Considerando python versão 3 e o GIT instalados no PC
+OBS: Considerando python versão 3.XX e o GIT instalados no PC
 
 1.  Crie o virtualenv que irá rodar o tracepp, com o commando:
 > $ sudo python3 -m venv traceppenv
