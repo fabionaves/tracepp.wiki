@@ -1,9 +1,17 @@
 ## Install
+OBS: Considerando python versão 3 e o GIT instalados no PC
+
 1.  Crie o virtualenv que irá rodar o tracepp, com o commando:
 > $ sudo python3 -m venv traceppenv
 
+Se for windows:
+> python -m venv traceppenv
+
 2. Inicie o virtualenv criado com o comando:
 > $ source traceppenv/bin/activate
+
+Se for windows:
+> traceppenv\Scripts\activate.bat
 
 3. Entre na pasta criada:
 > cd traceppenv/
