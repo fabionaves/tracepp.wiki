@@ -2,6 +2,7 @@
 OBS: Considerando python versão maior que a 3.0, python3-venv e o GIT instalados no PC
 
 1.  Crie o virtualenv que irá rodar o tracepp, com o commando:
+> $ sudo su
 > $ sudo python3 -m venv traceppenv
 
 Se for windows:
@@ -26,7 +27,7 @@ Se for windows:
 > $ pip3 install -r requeriments.txt
 
 7. Agora criamos o settings.py a partir do exemplo já disponibilizado no tracepp, para isso faça uma copia de tracepp/tracepp/settings_example.py  para tracepp/tracepp/settings.py  
-> $ cp tracepp/tracepp/settings_example.py tracepp/tracepp/settings.py
+> $ cp tracepp/settings_example.py tracepp/settings.py
 
 8. Vamos criar o banco de dados SQLite utilizado pelo tracepp com o commando
 > $ python3 manage.py makemigrations
