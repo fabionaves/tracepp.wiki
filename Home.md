@@ -4,6 +4,9 @@ OBS: Considerando python versão maior que a 3.0, python3-venv e o GIT instalado
 1.  Crie o virtualenv que irá rodar o tracepp, com o commando:
 > $ sudo python3 -m venv traceppenv
 
+1.1 Para executar os comandos como root:
+> $ sudo su
+
 Se for windows:
 > python -m venv traceppenv
 
