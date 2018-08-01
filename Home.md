@@ -19,26 +19,29 @@ Se for windows:
 4. Faça um clone do repositório GIT do tracepp, com o comando
 > $ git clone https://github.com/fabionaves/tracepp.git
 
-5. Agora vamos instalar as dependências do Tracepp, com o comando:
+5. Acesse a pasta tracepp criada após a clonagem do repositório
+> $ cd tracepp
+
+6. Agora vamos instalar as dependências do Tracepp, com o comando:
 > $ pip3 install -r requeriments.txt
 
-6. Agora criamos o settings.py a partir do exemplo já disponibilizado no tracepp, para isso faça uma copia de tracepp/tracepp/settings_example.py  para tracepp/tracepp/settings.py  
+7. Agora criamos o settings.py a partir do exemplo já disponibilizado no tracepp, para isso faça uma copia de tracepp/tracepp/settings_example.py  para tracepp/tracepp/settings.py  
 > $ cp tracepp/tracepp/settings_example.py tracepp/tracepp/settings.py
 
-7. Vamos criar o banco de dados SQLite utilizado pelo tracepp com o commando
+8. Vamos criar o banco de dados SQLite utilizado pelo tracepp com o commando
 > $ python3 tracepp/manage.py makemigrations
 
 > $ python3 tracepp/manage.py migrate
 
-8. Edite o arquivo settings.py para suas configurações.
+9. Edite o arquivo settings.py para suas configurações.
 
-9. Crie o usuário administrador do Tracepp
+10. Crie o usuário administrador do Tracepp
 > $ python3 manage.py createsuperuser
 
-10. Inicie o servidor:
+11. Inicie o servidor:
 > $ python3 tracepp/manage.py runserver
 
-11. Feito isso é só acessar a URL  http://localhost:8000/project/list/add/ e configurar o projeto.
+12. Feito isso é só acessar a URL  http://localhost:8000/project/list/add/ e configurar o projeto.
 
 
 
