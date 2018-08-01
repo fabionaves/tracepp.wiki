@@ -5,10 +5,7 @@ OBS: Considerando python versão maior que a 3.0, python3-venv e o GIT instalado
 
 > $ sudo su
 
-> $ sudo python3 -m venv traceppenv
-
-Se for windows:
-> python -m venv traceppenv
+> $ python3 -m venv traceppenv
 
 2. Inicie o virtualenv criado com o comando:
 > $ source traceppenv/bin/activate
