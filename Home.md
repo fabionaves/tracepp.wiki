@@ -20,11 +20,7 @@ Se for windows:
 > $ git clone https://github.com/fabionaves/tracepp.git
 
 5. Agora vamos instalar as dependências do Tracepp, com o comando:
-> $ pip3 install django 
-
-> $ pip3 install GitPython Pygments django-simple-history 
-
-> $ pip3 install python-redmine==1.5.1
+> $ pip3 install -r requeriments.txt
 
 6. Agora criamos o settings.py a partir do exemplo já disponibilizado no tracepp, para isso faça uma copia de tracepp/tracepp/settings_example.py  para tracepp/tracepp/settings.py  
 > $ cp tracepp/tracepp/settings_example.py tracepp/tracepp/settings.py
