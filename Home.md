@@ -23,7 +23,7 @@ Se for windows:
 > $ cd tracepp
 
 6. Agora vamos instalar as dependências do Tracepp, com o comando:
-> $ pip3 install -r requeriments.txt
+> $ pip3 install -r requirements.txt
 
 7. Agora criamos o settings.py a partir do exemplo já disponibilizado no tracepp, para isso faça uma copia de tracepp/tracepp/settings_example.py  para tracepp/tracepp/settings.py  
 > $ cp tracepp/settings_example.py tracepp/settings.py
