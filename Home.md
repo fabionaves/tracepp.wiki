@@ -29,9 +29,9 @@ Se for windows:
 > $ cp tracepp/tracepp/settings_example.py tracepp/tracepp/settings.py
 
 8. Vamos criar o banco de dados SQLite utilizado pelo tracepp com o commando
-> $ python3 tracepp/manage.py makemigrations
+> $ python3 manage.py makemigrations
 
-> $ python3 tracepp/manage.py migrate
+> $ python3 manage.py migrate
 
 9. Edite o arquivo settings.py para suas configurações.
 
@@ -39,7 +39,7 @@ Se for windows:
 > $ python3 manage.py createsuperuser
 
 11. Inicie o servidor:
-> $ python3 tracepp/manage.py runserver
+> $ python3 manage.py runserver
 
 12. Feito isso é só acessar a URL  http://localhost:8000/project/list/add/ e configurar o projeto.
 
