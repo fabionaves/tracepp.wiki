@@ -42,7 +42,7 @@ Se for windows:
 10. Inicie o servidor:
 > $ python3 tracepp/manage.py runserver
 
-11. Feito isso é só acessar a URL  http://localhost:8000/tracepp/project/list/add/ e configurar o projeto.
+11. Feito isso é só acessar a URL  http://localhost:8000/project/list/add/ e configurar o projeto.
 
 
 
